@@ -1,6 +1,6 @@
 {
   "default_model": {
-    "model_name": "mistral:latest",
+    "model_name": "Phi-2 (HF)",
     "type": "ollama"
   },
   "generation": {
